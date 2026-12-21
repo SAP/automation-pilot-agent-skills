@@ -1,41 +1,41 @@
 {
-  "version": "v1.0.0+source.a49537cd367134cf019829c584a38ebd7aa540b6be686912d0d5f18dd859f068",
-  "revision": "189914f7f7ee45be9bf71cb4caea0da6cd367979",
-  "sourceSHA256": "a49537cd367134cf019829c584a38ebd7aa540b6be686912d0d5f18dd859f068",
-  "toolchain": "go1.27.4",
+  "version": "v1.0.0+source.205965763df215fe61b221babeaf53ca714ecdb98d3c479b13fb8ba6caa532c0",
+  "revision": "cac49d9de94250540fbcd1d6c4798aa1e5bceb78",
+  "sourceSHA256": "205965763df215fe61b221babeaf53ca714ecdb98d3c479b13fb8ba6caa532c0",
+  "toolchain": "go1.27.5",
   "cgoEnabled": false,
   "flags": [
     "-trimpath",
     "-buildvcs=false",
     "-s",
     "-w",
-    "-X main.Version=v1.0.0+source.a49537cd367134cf019829c584a38ebd7aa540b6be686912d0d5f18dd859f068"
+    "-X main.Version=v1.0.0+source.205965763df215fe61b221babeaf53ca714ecdb98d3c479b13fb8ba6caa532c0"
   ],
   "artifacts": [
     {
       "target": "darwin-arm64",
       "path": "darwin-arm64/autopi",
-      "sha256": "cc12ea7acf05577bcfabbc935654cccc4ff0e07ccd68e930bdaae04fadfef3b0"
+      "sha256": "459712e3e8cbfa109e4d01d8680e1a644f58063298e90b93c4f493d272bf46e2"
     },
     {
       "target": "darwin-amd64",
       "path": "darwin-amd64/autopi",
-      "sha256": "aa7027a7ca74d9d5261547ef85fe6fac6859572ff3188ce8160ef7160f1c5e30"
+      "sha256": "da2f76710641f10f707f8264a36f897dbc0dff0bf6141e8e5478fadde0a11b92"
     },
     {
       "target": "linux-amd64",
       "path": "linux-amd64/autopi",
-      "sha256": "d1db02ec944983330a2e71e8f8d6ca19b69657cb03ebc61467ae76e10f65bd22"
+      "sha256": "b117f0b103f92c8bd67c589f1b1d4bfb3a190b77de1e13ad65eea698178890c3"
     },
     {
       "target": "linux-arm64",
       "path": "linux-arm64/autopi",
-      "sha256": "dfa37786ec93d984b92a1dab035a68b84a89512950ce2c6afd95c805de108249"
+      "sha256": "aa824a28c0625cc25095c0f2cc6b2cd788af3a8cb096a589d6fedeccae4641c8"
     },
     {
       "target": "windows-amd64",
       "path": "windows-amd64/autopi.exe",
-      "sha256": "b54ab8cf1841ed2358272f18711926d5cff04331404fca96ef778b561f46163a"
+      "sha256": "87e2076efe8ce95a5739db452bb4fb50a7e43914cb4ebd90ec791ba1b411aee3"
     }
   ]
 }
